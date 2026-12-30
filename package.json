@@ -1,0 +1,17 @@
+{
+  "name": "lib-packfile",
+  "version": "1.1.1",
+  "type": "module",
+  "license": "GPL-3.0-or-later",
+  "author": "mattbis",
+  "description": "Chunked binary packfile VFS and cache library following lib-agent conventions",
+  "exports": {
+    ".": "./src-mjs.dev/lib-packfile.mjs",
+    "./packfile": "./src-mjs.dev/lib/packfile/libpf_PackFile.mjs",
+    "./managed": "./src-mjs.dev/lib/packfile/libpf_managed.mjs",
+    "./fid": "./src-mjs.dev/lib/fid/libpf_fid.mjs"
+  },
+  "scripts": {
+    "test": "node --test src-mjs.testing/*.test.mjs"
+  }
+}
